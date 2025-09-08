@@ -5,8 +5,7 @@
   "main": "index.js",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "vercel-build": "npm install && npm run build"
   },
   "repository": {
     "type": "git",
